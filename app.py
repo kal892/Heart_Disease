@@ -6,7 +6,7 @@ import pickle
 st.set_page_config(page_icon='❤️', page_title='Heart Disease Detector', layout='wide')
 
 with st.sidebar:
-    st.title("HEART DISEASE PREDICTION APPLICATION")
+    st.title("CardioCare: HEART DISEASE PREDICTION")
     st.image("https://cdn-icons-png.flaticon.com/512/4490/4490641.png")
 
 #load dataset
@@ -74,4 +74,5 @@ with st.container(border=True):
             st.image('https://t4.ftcdn.net/jpg/10/31/02/31/360_F_1031023150_2anqMJmLC6fTSUMfOv9914z8hNNcS3A4.jpg', width= 150)
         else:
             st.subheader('HIGH RISK OF HEART DISEASE')
+
             st.image('https://static.vecteezy.com/system/resources/previews/047/743/949/non_2x/heart-risk-icon-vector.jpg', width=150)
