@@ -1,6 +1,6 @@
 import pandas as pd
 import streamlit as st
-import pickle
+import joblib
 
 #page setup
 st.set_page_config(page_icon='❤️', page_title='Heart Disease Detector', layout='wide')
@@ -13,8 +13,7 @@ with st.sidebar:
 df= pd.read_csv('cleaned_data.csv')
 
 #load model
-with open('log_model.pkl', 'rb') as file:
-    model= pickle.load(file)
+model= joblib.load('log_model.joblib')
 
 #user input
 with st.container(border=True):
